@@ -1,6 +1,7 @@
 # Object Oriented Syntax
 - When discussing classes and methods, tcab's syntax is very similar to Java.
 - Other than that, there are many small syntactic differences.
+- One main difference is that the file on which you run the compiler must contain a class name Main with a function name main (with a single String[] argument for cli args). This will be the entry point of the resulting program.
 
 ## Comments
 - There are three different types of comments in tcab
