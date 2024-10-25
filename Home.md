@@ -1,9 +1,9 @@
 # Welcome to the tcab wiki!
 
-## This will be a guide to explain the ins and outs of the tcab language.
+This will be a guide to explain the ins and outs of the tcab language.
 
-## Tcab is a strongly typed object oriented language that transpiles to C.
-## All error/memory safety checking is done at compile time.
+Tcab is a strongly typed object oriented language that transpiles to C.
+All error/memory safety checking is done at compile time.
 
 ## (WIP) The compiler will eventually support many different platforms and architectures including:
 ### Platforms:
